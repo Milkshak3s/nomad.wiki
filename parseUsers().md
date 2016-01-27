@@ -1,4 +1,5 @@
 Parses a list of users with the following format:
+
 `
 Administrators
 [admin user names]
