@@ -1,10 +1,10 @@
 [displayBanner()](https://github.com/SkidMaster/nomad/wiki/displayBanner())
 
-[parseUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/parseUsers())
+[parseUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/parseUsers(string-fileName))
 
-[updatePasswords(string filename, string pass)](https://github.com/SkidMaster/nomad/wiki/updatePasswords())
+[updatePasswords(string filename, string pass)](https://github.com/SkidMaster/nomad/wiki/updatePasswords(string-filename, string-pass))
 
-[regroupUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/regroupUsers())
+[regroupUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/regroupUsers(string-fileName))
 
 modifyLSP(LPCWSTR section, LPCWSTR key, LPWSTR buffer)
 
