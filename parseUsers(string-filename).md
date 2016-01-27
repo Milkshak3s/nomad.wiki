@@ -11,6 +11,6 @@ Executes different commands based on the user group.
 
 Arguments:
 
-`string fileName: Path to userlist file`
+`string filename: Path to userlist file`
 
 > TODO: Accept specified commands as arguments, e.e. parseUsers(userlist, adminCmd(), userCmd())
