@@ -10,4 +10,4 @@ Users
 Executes different commands based on the user group.
 
 
-TODO: Accept specified commands as arguments, e.e. parseUsers(userlist, adminCmd(), userCmd())
+> TODO: Accept specified commands as arguments, e.e. parseUsers(userlist, adminCmd(), userCmd())
