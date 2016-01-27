@@ -1,8 +1,8 @@
 Welcome to the nomad wiki!
 
 
-Functions
+[Functions](https://github.com/SkidMaster/nomad/wiki/Functions)
 
-Tools
+[Tools](https://github.com/SkidMaster/nomad/wiki/Tools)
 
-Usage
+[Usage](https://github.com/SkidMaster/nomad/wiki/Usage)
