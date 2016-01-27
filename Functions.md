@@ -1,6 +1,6 @@
 [displayBanner()](https://github.com/SkidMaster/nomad/wiki/displayBanner())
 
-[parseUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/parseUsers(string-fileName))
+[parseUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/parseUsers(string-filename))
 
 [updatePasswords(string filename, string pass)](https://github.com/SkidMaster/nomad/wiki/updatePasswords(string-filename, string-pass))
 
