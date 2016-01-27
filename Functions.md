@@ -8,24 +8,24 @@
 
 modifyLSP(LPCWSTR section, LPCWSTR key, LPWSTR buffer)
 
-fixLSP()
+[fixLSP()](https://github.com/SkidMaster/nomad/wiki/fixLSP())
 
-fixFirewall()
+[fixFirewall()](https://github.com/SkidMaster/nomad/wiki/fixFirewall())
 
-fixServices()
+[fixServices()](https://github.com/SkidMaster/nomad/wiki/fixServices())
 
-updateSoftware()
+[updateSoftware()](https://github.com/SkidMaster/nomad/wiki/updateSoftware())
 
-displayStartup()
+[displayStartup()](https://github.com/SkidMaster/nomad/wiki/displayStartup())
 
-fileSearch()
+[fileSearch()](https://github.com/SkidMaster/nomad/wiki/fileSearch())
 
-updateSystem()
+[updateSystem()](https://github.com/SkidMaster/nomad/wiki/updateSystem())
 
-displayListening()
+[displayListening()](https://github.com/SkidMaster/nomad/wiki/displayListening())
 
-testFunc()
+[testFunc()](https://github.com/SkidMaster/nomad/wiki/testFunc())
 
-menu()
+[menu()](https://github.com/SkidMaster/nomad/wiki/menu())
 
-main()
+[main()](https://github.com/SkidMaster/nomad/wiki/main())
