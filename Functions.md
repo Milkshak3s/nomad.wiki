@@ -1,4 +1,4 @@
-displayBanner()
+[displayBanner()](https://github.com/SkidMaster/nomad/wiki/displayBanner())
 
 parseUsers(string fileName)
 
