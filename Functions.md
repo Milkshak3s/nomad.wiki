@@ -1,0 +1,31 @@
+displayBanner()
+
+parseUsers(string fileName)
+
+updatePasswords(string filename, string pass)
+
+regroupUsers(string fileName)
+
+modifyLSP(LPCWSTR section, LPCWSTR key, LPWSTR buffer)
+
+fixLSP()
+
+fixFirewall()
+
+fixServices()
+
+updateSoftware()
+
+displayStartup()
+
+fileSearch()
+
+updateSystem()
+
+displayListening()
+
+testFunc()
+
+menu()
+
+main()
