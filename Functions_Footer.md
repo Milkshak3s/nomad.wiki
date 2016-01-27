@@ -1,3 +1,5 @@
+**Functions**
+
 > [displayBanner()](https://github.com/SkidMaster/nomad/wiki/displayBanner())
 
 > [parseUsers(string fileName)](https://github.com/SkidMaster/nomad/wiki/parseUsers(string-fileName))
